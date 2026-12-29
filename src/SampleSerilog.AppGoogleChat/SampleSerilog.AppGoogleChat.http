@@ -1,0 +1,6 @@
+@SampleSerilog.AppGoogleChat_HostAddress = http://localhost:5006
+
+GET {{SampleSerilog.AppGoogleChat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

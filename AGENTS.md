@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-serilog-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-serilog**.
 
 ## Read the README first
 
@@ -15,17 +15,17 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-serilog-sample`
-- Solution: `GHLearning.SerilogSample.sln`
+- GitHub: `gordon-hung/sample-serilog`
+- Solution: `SampleSerilog.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleSerilog.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.SerilogSample.AppConsole/GHLearning.SerilogSample.AppConsole.csproj` (web)
-  - `src/GHLearning.SerilogSample.AppGoogleChat/GHLearning.SerilogSample.AppGoogleChat.csproj` (web)
-  - `src/GHLearning.SerilogSample.AppOpenTelemetry/GHLearning.SerilogSample.AppOpenTelemetry.csproj` (web)
-  - `src/GHLearning.SerilogSample.AppSeq/GHLearning.SerilogSample.AppSeq.csproj` (web)
-  - `src/GHLearning.SerilogSample.WebApi/GHLearning.SerilogSample.WebApi.csproj` (web)
-  - `tests/GHLearning.SerilogSample.AppTests/GHLearning.SerilogSample.AppTests.csproj` (tests)
+  - `src/SampleSerilog.AppConsole/SampleSerilog.AppConsole.csproj` (web)
+  - `src/SampleSerilog.AppGoogleChat/SampleSerilog.AppGoogleChat.csproj` (web)
+  - `src/SampleSerilog.AppOpenTelemetry/SampleSerilog.AppOpenTelemetry.csproj` (web)
+  - `src/SampleSerilog.AppSeq/SampleSerilog.AppSeq.csproj` (web)
+  - `src/SampleSerilog.WebApi/SampleSerilog.WebApi.csproj` (web)
+  - `tests/SampleSerilog.AppTests/SampleSerilog.AppTests.csproj` (tests)
 
 ## Build and test
 

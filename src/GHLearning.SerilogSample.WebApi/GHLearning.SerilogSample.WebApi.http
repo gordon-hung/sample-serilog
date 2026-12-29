@@ -1,6 +1,0 @@
-@GHLearning.SerilogSample.WebApi_HostAddress = http://localhost:5186
-
-GET {{GHLearning.SerilogSample.WebApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

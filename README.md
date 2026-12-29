@@ -1,22 +1,22 @@
-# ghlearning-serilog-sample
+# sample-serilog
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-serilog-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-serilog-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-serilog-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-serilog-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-serilog-sample)
+[![GitHub Actions](https://github.com/gordon-hung/sample-serilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-serilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-serilog) [![codecov](https://codecov.io/github/gordon-hung/sample-serilog/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-serilog)
 
 **English** | [繁體中文](README.zh-TW.md)
 
 ## Purpose and scope
 
-GHLearning.SerilogSample shows how to integrate **Serilog**, a structured logging library for .NET, with different outputs and monitoring systems. Each sample application demonstrates a different integration pattern.
+SampleSerilog shows how to integrate **Serilog**, a structured logging library for .NET, with different outputs and monitoring systems. Each sample application demonstrates a different integration pattern.
 
 ## Sample applications
 
 | Project | Sink |
 |---|---|
-| `GHLearning.SerilogSample.AppConsole` | Console (compact JSON formatting) |
-| `GHLearning.SerilogSample.AppSeq` | Seq (`Serilog.Sinks.Seq`) |
-| `GHLearning.SerilogSample.AppOpenTelemetry` | OpenTelemetry / OTLP (`Serilog.Sinks.OpenTelemetry`) |
-| `GHLearning.SerilogSample.AppGoogleChat` | Google Chat alerts (`Serilog.Sinks.GoogleChat`) |
-| `GHLearning.SerilogSample.WebApi` | All of the above combined, plus trace identifier enrichment |
+| `SampleSerilog.AppConsole` | Console (compact JSON formatting) |
+| `SampleSerilog.AppSeq` | Seq (`Serilog.Sinks.Seq`) |
+| `SampleSerilog.AppOpenTelemetry` | OpenTelemetry / OTLP (`Serilog.Sinks.OpenTelemetry`) |
+| `SampleSerilog.AppGoogleChat` | Google Chat alerts (`Serilog.Sinks.GoogleChat`) |
+| `SampleSerilog.WebApi` | All of the above combined, plus trace identifier enrichment |
 
 Every app adds correlation IDs (`Serilog.Enrichers.CorrelationId`, `CustomCorrelationIdProvider`, `HandleCorrelationActionFilter`) and exception details (`Serilog.Exceptions`).
 
@@ -44,7 +44,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download), plus Seq, a
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.SerilogSample.AppConsole
+dotnet run --project src/SampleSerilog.AppConsole
 ```
 
 The tests need none of these services: every sink is redirected to the console and Sentry is turned off.
