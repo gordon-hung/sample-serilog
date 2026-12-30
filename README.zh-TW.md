@@ -1,6 +1,6 @@
 # sample-serilog
 
-[![GitHub Actions](https://github.com/gordon-hung/sample-serilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-serilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-serilog) [![codecov](https://codecov.io/github/gordon-hung/sample-serilog/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-serilog)
+[![GitHub Actions](https://github.com/gordon-hung/sample-serilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-serilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-serilog) [![codecov](https://codecov.io/github/gordon-hung/sample-serilog/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-serilog)
 
 [English](README.md) | **繁體中文**
 
