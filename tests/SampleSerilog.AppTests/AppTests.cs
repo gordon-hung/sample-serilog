@@ -81,12 +81,12 @@ public abstract class AppTests<TMarker> where TMarker : class
 	}
 }
 
-public sealed class AppConsoleTests : AppTests<AppConsole.WeatherForecast>;
+public sealed class AppConsoleTests : AppTests<AppConsole.Controllers.InfoController>;
 
-public sealed class AppGoogleChatTests : AppTests<AppGoogleChat.WeatherForecast>;
+public sealed class AppGoogleChatTests : AppTests<AppGoogleChat.Controllers.InfoController>;
 
-public sealed class AppOpenTelemetryTests : AppTests<AppOpenTelemetry.WeatherForecast>;
+public sealed class AppOpenTelemetryTests : AppTests<AppOpenTelemetry.Controllers.InfoController>;
 
-public sealed class AppSeqTests : AppTests<AppSeq.WeatherForecast>;
+public sealed class AppSeqTests : AppTests<AppSeq.Controllers.InfoController>;
 
-public sealed class WebApiTests : AppTests<WebApi.WeatherForecast>;
+public sealed class WebApiTests : AppTests<WebApi.Controllers.InfoController>;

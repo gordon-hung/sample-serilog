@@ -18,6 +18,8 @@ SampleSerilog shows how to integrate **Serilog**, a structured logging library f
 | `SampleSerilog.AppGoogleChat` | Google Chat alerts (`Serilog.Sinks.GoogleChat`) |
 | `SampleSerilog.WebApi` | All of the above combined, plus trace identifier enrichment |
 
+Each `Program.cs` keeps the complete Serilog setup, and the sinks are listed under `Serilog:WriteTo` in `appsettings.json`. The Web API plumbing that is the same everywhere (controllers, OpenAPI, correlation ID, health checks and common enrichers) lives in `SampleSerilog.ServiceDefaults`.
+
 Every app adds correlation IDs (`Serilog.Enrichers.CorrelationId`, `CustomCorrelationIdProvider`, `HandleCorrelationActionFilter`) and exception details (`Serilog.Exceptions`).
 
 ## Core concepts

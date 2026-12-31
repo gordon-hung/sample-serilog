@@ -1,7 +1,8 @@
 ﻿using CorrelationId;
 using CorrelationId.Abstractions;
+using Microsoft.AspNetCore.Http;
 
-namespace SampleSerilog.AppConsole.Correlations;
+namespace SampleSerilog.ServiceDefaults.Correlations;
 
 public class CustomCorrelationIdProvider : ICorrelationIdProvider
 {

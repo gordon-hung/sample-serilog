@@ -24,6 +24,7 @@ The README explains what this sample demonstrates, how it is organised and how t
   - `src/SampleSerilog.AppGoogleChat/SampleSerilog.AppGoogleChat.csproj` (web)
   - `src/SampleSerilog.AppOpenTelemetry/SampleSerilog.AppOpenTelemetry.csproj` (web)
   - `src/SampleSerilog.AppSeq/SampleSerilog.AppSeq.csproj` (web)
+  - `src/SampleSerilog.ServiceDefaults/SampleSerilog.ServiceDefaults.csproj` (library, Web API setup shared by every app)
   - `src/SampleSerilog.WebApi/SampleSerilog.WebApi.csproj` (web)
   - `tests/SampleSerilog.AppTests/SampleSerilog.AppTests.csproj` (tests)
 
@@ -42,6 +43,7 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 ## Conventions
 
 - Follow the existing code style and `.editorconfig` (when present). Match the surrounding code before introducing new patterns.
+- Put setup that is identical in every app in `SampleSerilog.ServiceDefaults`; keep the Serilog setup that a sample demonstrates in its own `Program.cs`.
 - Async methods end with `Async`; interfaces start with `I`; prefer constructor injection.
 - Tests use xUnit + NSubstitute. Do not introduce other test or mocking frameworks (NUnit, MSTest, Moq, FakeItEasy). Add or update tests together with behaviour changes.
 - Values in `appsettings*.json` are local development samples. Never commit real secrets, tokens or connection strings.

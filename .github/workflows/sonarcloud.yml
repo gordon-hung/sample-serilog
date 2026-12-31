@@ -35,7 +35,6 @@ jobs:
       - name: Install SonarScanner for .NET
         run: dotnet tool install dotnet-sonarscanner --version 12.2.0 --tool-path ./.sonar/scanner
 
-      # 各範例的 Program.cs 刻意各自完整、內容相近，因此不計入重複率（其他檢查不受影響）
       - name: Begin analysis
         run: >
           ./.sonar/scanner/dotnet-sonarscanner begin
@@ -44,7 +43,6 @@ jobs:
           /d:sonar.host.url="https://sonarcloud.io"
           /d:sonar.token="$SONAR_TOKEN"
           /d:sonar.cs.opencover.reportsPaths="**/TestResults/**/coverage.opencover.xml"
-          /d:sonar.cpd.exclusions="**/Program.cs"
 
       - name: Build
         run: dotnet build --configuration Release --no-incremental

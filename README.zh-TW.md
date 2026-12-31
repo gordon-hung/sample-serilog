@@ -18,6 +18,8 @@ SampleSerilog 示範如何將 .NET 的結構化記錄函式庫 **Serilog** 整�
 | `SampleSerilog.AppGoogleChat` | Google Chat 警示（`Serilog.Sinks.GoogleChat`） |
 | `SampleSerilog.WebApi` | 整合上述所有 sink，並加上 trace identifier enrichment |
 
+各 `Program.cs` 保留完整的 Serilog 設定流程，sink 列在 `appsettings.json` 的 `Serilog:WriteTo`。所有應用程式相同的 Web API 基礎設定（controller、OpenAPI、Correlation ID、健康檢查與共用的 enricher）放在 `SampleSerilog.ServiceDefaults`。
+
 每個應用程式都會加上 Correlation ID（`Serilog.Enrichers.CorrelationId`、`CustomCorrelationIdProvider`、`HandleCorrelationActionFilter`）與例外詳細資訊（`Serilog.Exceptions`）。
 
 ## 核心概念

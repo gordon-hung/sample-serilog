@@ -3,7 +3,7 @@ using CorrelationId;
 using CorrelationId.Abstractions;
 using Microsoft.AspNetCore.Mvc.Filters;
 
-namespace SampleSerilog.WebApi.Filters;
+namespace SampleSerilog.ServiceDefaults.Filters;
 
 public class HandleCorrelationActionFilter(
 	ICorrelationIdProvider correlationIdProvider) : IActionFilter

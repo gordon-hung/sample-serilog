@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleSerilog.AppOpenTeleme
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleSerilog.AppGoogleChat", "src\SampleSerilog.AppGoogleChat\SampleSerilog.AppGoogleChat.csproj", "{F8DFE2A9-8645-40ED-91B0-DB366E416C87}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleSerilog.ServiceDefaults", "src\SampleSerilog.ServiceDefaults\SampleSerilog.ServiceDefaults.csproj", "{6F0C1B7E-3D52-4B7A-9E41-52C8A7D0F316}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleSerilog.AppTests", "tests\SampleSerilog.AppTests\SampleSerilog.AppTests.csproj", "{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}"
@@ -49,6 +51,10 @@ Global
 		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F0C1B7E-3D52-4B7A-9E41-52C8A7D0F316}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F0C1B7E-3D52-4B7A-9E41-52C8A7D0F316}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F0C1B7E-3D52-4B7A-9E41-52C8A7D0F316}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F0C1B7E-3D52-4B7A-9E41-52C8A7D0F316}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -59,6 +65,7 @@ Global
 		{0B224714-2E65-4980-840E-97C63458AA5A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{543712ED-7D12-4B66-807E-404FE48590C7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{F8DFE2A9-8645-40ED-91B0-DB366E416C87} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{6F0C1B7E-3D52-4B7A-9E41-52C8A7D0F316} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
